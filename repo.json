@@ -5,12 +5,12 @@
   {
    "id": "com.pornsawas.notisound",
    "name": "NotiSound",
-   "version": "1.1.0",
+   "version": "1.1.1",
    "author": "Pornsawas",
    "description": "เลือกแอปทั้งหมดใน iPhone เพื่อเปลี่ยนเสียงแจ้งเตือนแยกแอป (เช่น LINE, Facebook) พร้อมเสียงสำเร็จรูปและนำเข้าเสียงเอง",
    "section": "Notifications",
-   "file": "packages/com.pornsawas.notisound-1.1.0.json",
-   "sha256": "7bebc623fc6dca16849675b6798e4a34052d530330e852aa1faa6629b934cc79",
+   "file": "packages/com.pornsawas.notisound-1.1.1.json",
+   "sha256": "a9e10c6b20f949917f208ca8fa3129517201c05ade7f4aa0e197564010ff629a",
    "icon": "icons/com.pornsawas.notisound.png"
   }
  ],
