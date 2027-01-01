@@ -1,0 +1,18 @@
+{
+ "name": "NotiSound Repo",
+ "description": "Custom notification sound controller tweaks for jinsb.",
+ "packages": [
+  {
+   "id": "com.pornsawas.notisound",
+   "name": "NotiSound",
+   "version": "1.0.0",
+   "author": "Pornsawas",
+   "description": "เปลี่ยนเสียงแจ้งเตือนแยกตามแอป และนำเข้าไฟล์เสียงของตัวเองได้ (MP3/M4A/WAV/CAF)",
+   "section": "Notifications",
+   "file": "packages/com.pornsawas.notisound-1.0.0.json",
+   "sha256": "8ffea0f0110c2a0645d685f6de8e4dc3810612b9e312c5d63e35156614396821",
+   "icon": "icons/com.pornsawas.notisound.png"
+  }
+ ],
+ "icon": "icon.png"
+}
