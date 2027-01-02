@@ -5,12 +5,12 @@
   {
    "id": "com.pornsawas.notisound",
    "name": "NotiSound",
-   "version": "2.1.0",
+   "version": "2.1.1",
    "author": "Pornsawas",
-   "description": "เปลี่ยนเสียงแจ้งเตือนแยกแอป & ตามชื่อคนทัก/คีย์เวิร์ด (Free: 2 แอป | Pro: ไม่จำกัด + คีย์เวิร์ด + เสียงตบมุกครบชุด + VIP ทะลุโหมดเงียบ)",
+   "description": "เปลี่ยนเสียงแจ้งเตือนแยกแอป & ตามชื่อคนทัก/คีย์เวิร์ด (Open Beta: ปลดล็อกฟีเจอร์ PRO ให้ทดลองใช้ฟรีชั่วคราว)",
    "section": "Notifications",
-   "file": "packages/com.pornsawas.notisound-2.1.0.json",
-   "sha256": "63ff2218c70112efbb004e3aac331d33c4b275c7ee91abebe39ded363e0bdea2",
+   "file": "packages/com.pornsawas.notisound-2.1.1.json",
+   "sha256": "0545a93d0e336e5764971f4484525c2870fe5f929cd7e1aa55b57473e3b2ff12",
    "icon": "icons/com.pornsawas.notisound.png"
   }
  ],
