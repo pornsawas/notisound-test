@@ -10,7 +10,7 @@
    "description": "เปลี่ยนเสียงแจ้งเตือนแยกแอป & ตามชื่อคนทัก/คีย์เวิร์ด (Open Beta: ปลดล็อกฟีเจอร์ PRO ให้ทดลองใช้ฟรีชั่วคราว)",
    "section": "Notifications",
    "file": "packages/com.pornsawas.notisound-2.1.2.json",
-   "sha256": "47362552e763dc8a676e673de59d3fa6df407db5051d94dcad5228b77fa11c1e",
+   "sha256": "78ce884322889ab60929c76c78f475c7695edb124a1cdb17e859a0d0298d6c90",
    "icon": "icons/com.pornsawas.notisound.png"
   }
  ],
