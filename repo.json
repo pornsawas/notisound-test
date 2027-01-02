@@ -3,6 +3,17 @@
  "description": "ทวีคเปลี่ยนเสียงแจ้งเตือนแยกแอปสำหรับ jinsb โดย กุมารทอง",
  "packages": [
   {
+   "id": "com.pornsawas.fakelocation",
+   "name": "FakeLocation",
+   "version": "1.0.0",
+   "author": "กุมารทอง",
+   "description": "ปลอมพิกัด GPS แยกตามแอปที่เลือก พร้อมหน้าเลือกแอปและแผนที่ในตัวสำหรับ jinsb",
+   "section": "Utilities",
+   "file": "packages/com.pornsawas.fakelocation-1.0.0.json",
+   "sha256": "b98a3c7431976c8dfc61c20c01ed79643c22a46a2dbf3f84862ac82d73029971",
+   "icon": "icons/com.pornsawas.fakelocation.png"
+  },
+  {
    "id": "com.pornsawas.notisound",
    "name": "NotiSound",
    "version": "2.1.2",
