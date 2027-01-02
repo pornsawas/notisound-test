@@ -1,8 +1,8 @@
 {
  "id": "com.pornsawas.notisound",
  "name": "NotiSound",
- "version": "2.1.1",
- "author": "Pornsawas",
+ "version": "2.1.2",
+ "author": "กุมารทอง",
  "description": "เปลี่ยนเสียงแจ้งเตือนแยกแอป & ตามชื่อคนทัก/คีย์เวิร์ด (Open Beta: ปลดล็อกฟีเจอร์ PRO ให้ทดลองใช้ฟรีชั่วคราว)",
  "section": "Notifications",
  "prefs": [

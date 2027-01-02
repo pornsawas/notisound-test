@@ -1,16 +1,16 @@
 {
  "name": "NotiSound Repo",
- "description": "Custom notification sound controller tweaks for jinsb.",
+ "description": "ทวีคเปลี่ยนเสียงแจ้งเตือนแยกแอปสำหรับ jinsb โดย กุมารทอง",
  "packages": [
   {
    "id": "com.pornsawas.notisound",
    "name": "NotiSound",
-   "version": "2.1.1",
-   "author": "Pornsawas",
+   "version": "2.1.2",
+   "author": "กุมารทอง",
    "description": "เปลี่ยนเสียงแจ้งเตือนแยกแอป & ตามชื่อคนทัก/คีย์เวิร์ด (Open Beta: ปลดล็อกฟีเจอร์ PRO ให้ทดลองใช้ฟรีชั่วคราว)",
    "section": "Notifications",
-   "file": "packages/com.pornsawas.notisound-2.1.1.json",
-   "sha256": "0545a93d0e336e5764971f4484525c2870fe5f929cd7e1aa55b57473e3b2ff12",
+   "file": "packages/com.pornsawas.notisound-2.1.2.json",
+   "sha256": "47362552e763dc8a676e673de59d3fa6df407db5051d94dcad5228b77fa11c1e",
    "icon": "icons/com.pornsawas.notisound.png"
   }
  ],
